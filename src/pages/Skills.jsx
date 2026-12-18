@@ -21,6 +21,7 @@ const ROWS = [
     { title: "Programming Languages", items: ["Python", "C", "C++", "Java"] },
     { title: "Web Technologies", items: ["HTML", "CSS", "JavaScript", "React"] },
     { title: "Databases & Tools", items: ["MySQL", "MongoDB", "Git"] },
+  ],
   [
     {
       title: "Core Concepts",
