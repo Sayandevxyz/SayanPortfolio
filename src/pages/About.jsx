@@ -73,7 +73,7 @@ const AboutMe = () => {
         </p>
 
         <p>
-            1st-year B.Tech Engineering student with hands-on experience in ML & DL Projects. Proficient in Python, scikitlearn,pytorch,tensorflow and data preprocessing. Seeking internship opportunities to apply skills and contribute to
+            2nd-year B.Tech CSBS Engineering student with hands-on experience in ML & DL Projects. Proficient in Python, scikitlearn,pytorch,tensorflow and data preprocessing. Seeking internship opportunities to apply skills and contribute to
             impactful AI solutions.
         </p>
 
