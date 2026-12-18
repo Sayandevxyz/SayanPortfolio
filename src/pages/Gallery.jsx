@@ -8,7 +8,7 @@ const IMAGES = {
     {
       id: 1,
       caption: "Digha Beach 🌲🌫️",
-      photos: ["/sayan1.jpg", "/photo4.jpg"],
+      photos: ["/photo4.jpg"],
     },
     {
       id: 2,
